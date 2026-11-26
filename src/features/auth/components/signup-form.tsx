@@ -61,15 +61,16 @@ export function SignupForm({ search }: { search: AuthSearch }) {
 
   return (
     <div className="flex flex-col gap-10 md:gap-6">
-      <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3" aria-label="Criar conta na Kurio">
-        <TextField control={control} name="username" label="Nome de usuário" hideLabel autoComplete="username" placeholder="Nome de usuário" />
-        <TextField control={control} name="email" label="E-mail" hideLabel type="email" autoComplete="email" placeholder="Digite seu e-mail" />
-        <TextField control={control} name="password" label="Senha" hideLabel type="password" autoComplete="new-password" placeholder="Senha" />
+      <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3.5 md:gap-3" aria-label="Criar conta na Kurio">
+        <TextField control={control} name="username" label="Nome de usuário" hideLabel className="h-12 md:h-10" autoComplete="username" placeholder="Nome de usuário" />
+        <TextField control={control} name="email" label="E-mail" hideLabel className="h-12 md:h-10" type="email" autoComplete="email" placeholder="Digite seu e-mail" />
+        <TextField control={control} name="password" label="Senha" hideLabel className="h-12 md:h-10" type="password" autoComplete="new-password" placeholder="Senha" />
         <TextField
           control={control}
           name="confirmPassword"
           label="Confirmar senha"
           hideLabel
+          className="h-12 md:h-10"
           type="password"
           autoComplete="new-password"
           placeholder="Confirmar senha"
@@ -79,7 +80,7 @@ export function SignupForm({ search }: { search: AuthSearch }) {
             {register.error.message}
           </p>
         ) : null}
-        <Button type="submit" className="mt-6 h-14 text-base md:mt-3" disabled={register.isPending}>
+        <Button type="submit" className="mt-6 h-[60px] text-base md:mt-3 md:h-14" disabled={register.isPending}>
           {register.isPending ? 'Criando...' : 'Criar conta'}
         </Button>
       </form>

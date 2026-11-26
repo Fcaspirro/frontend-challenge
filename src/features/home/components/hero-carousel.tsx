@@ -40,13 +40,13 @@ export function HeroCarousel() {
 
   return (
     <section aria-labelledby="hero-titulo" aria-roledescription="carrossel" className="relative">
-      <div className="relative overflow-hidden rounded-3xl bg-[radial-gradient(circle_at_20%_80%,#5a3a21_0%,#2d1d14_55%,#241612_100%)] p-4 md:rounded-none md:bg-none md:p-0">
-        <div className="grid grid-cols-[1fr_auto] items-center gap-4 md:grid-cols-[1fr_minmax(0,450px)] md:gap-10 md:pl-10">
+      <div className="relative overflow-hidden rounded-3xl bg-[radial-gradient(circle_at_20%_80%,#5a3a21_0%,#2d1d14_55%,#241612_100%)] px-4 pt-2.5 pb-1 md:rounded-none md:bg-none md:p-0">
+        <div className="grid grid-cols-[1fr_auto] items-start gap-1 md:grid-cols-[1fr_minmax(0,450px)] md:items-center md:gap-10 md:pl-10">
           <div className="flex flex-col">
             <p className="text-xs font-bold md:text-sm">Bem-vindo à Kurio</p>
             <h1
               id="hero-titulo"
-              className="mt-3 text-lg leading-7 font-bold uppercase md:mt-2 md:text-[40px] md:leading-[70px]"
+              className="mt-2 text-lg leading-7 font-bold uppercase md:mt-2 md:text-[40px] md:leading-[70px]"
             >
               <span className="md:hidden">Seja dono da cultura digital</span>
               <span className="hidden md:inline">

@@ -39,9 +39,9 @@ export function LoginForm({ search }: { search: AuthSearch }) {
           Sua sessão expirou. Entre novamente para continuar de onde parou.
         </p>
       ) : null}
-      <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3" aria-label="Entrar na Kurio">
-        <TextField control={control} name="email" label="E-mail" hideLabel type="email" autoComplete="email" placeholder="contato@email.com" />
-        <TextField control={control} name="password" label="Senha" hideLabel type="password" autoComplete="current-password" placeholder="Senha" />
+      <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3.5 md:gap-3" aria-label="Entrar na Kurio">
+        <TextField control={control} name="email" label="E-mail" hideLabel className="h-12 md:h-10" type="email" autoComplete="email" placeholder="contato@email.com" />
+        <TextField control={control} name="password" label="Senha" hideLabel className="h-12 md:h-10" type="password" autoComplete="current-password" placeholder="Senha" />
         <button
           type="button"
           className="self-end text-sm text-primary hover:underline"
@@ -54,7 +54,7 @@ export function LoginForm({ search }: { search: AuthSearch }) {
             {errorMessage(login.error)}
           </p>
         ) : null}
-        <Button type="submit" className="mt-6 h-14 text-base md:mt-3" disabled={login.isPending}>
+        <Button type="submit" className="mt-6 h-[60px] text-base md:mt-3 md:h-14" disabled={login.isPending}>
           {login.isPending ? 'Entrando...' : 'Entrar'}
         </Button>
       </form>
