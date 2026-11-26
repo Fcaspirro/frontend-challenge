@@ -2,6 +2,9 @@
 
 ![React](https://img.shields.io/badge/React-19-149eca) ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178c6) ![TanStack](https://img.shields.io/badge/TanStack-Router%20%2B%20Query-ff4154) ![Tailwind](https://img.shields.io/badge/Tailwind-4-38bdf8) ![MSW](https://img.shields.io/badge/MSW-2-ff6a33) ![Playwright](https://img.shields.io/badge/Playwright-55%20tests-2ead33)
 
+**Live demo:** https://frontend-challenge-nine-tawny.vercel.app  
+**Repository:** https://github.com/Fcaspirro/frontend-challenge
+
 ### Context
 
 Frontend challenge solution. An NFT marketplace built with React and TypeScript from the Figma layout. The whole backend is simulated at the network layer with MSW, including real time over Socket.IO, so the app runs fully in the browser in development, tests and the deployed demo.
